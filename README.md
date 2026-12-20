@@ -21,7 +21,7 @@ Full-stack developer in **Davao City, Philippines** building web apps, internal 
 | **[JP&nbsp;Connect](https://jp-connect.vercel.app/)** | St. John Paul II College of Davao | `Next.js` `TypeScript` `PostgreSQL` `Supabase` `Google Calendar API` | **7,207** profiles · **781** validated exam slots (**0** overlaps) · **14,778** registrar records · **PHP 707,750** SSC ledger |
 | **OWWA&nbsp;CSMR** | OWWA Region XI | `Next.js` `TypeScript` `PostgreSQL` `Supabase` `ExcelJS` | **4,632** citizen/OFW responses across **10** units · 3–4 day manual rollup reduced to **<1s** 1-click ARTA/CSC Excel export |
 | **[JP&nbsp;Intrams](https://jp-intrams.vercel.app/)** | St. John Paul II College of Davao | `Next.js` `Supabase Realtime` `Upstash Redis` | Live standings across **9** departments and **23** events · 5-slide gym projector view + Lua rate-limited cheer engine |
-| **OWWA&nbsp;SPRS** | OWWA Region XI | `Next.js` `TypeScript` `PostgreSQL` `Zod` `ExcelJS` | Sole developer · MFO indicator tree, 4-way LB/SB sex disaggregation, and 1-click OWWA Central Excel workbooks |
+| **OWWA&nbsp;SPRS** | OWWA Region XI | `Next.js` `TypeScript` `PostgreSQL` `Zod` `ExcelJS` | MFO indicator tree, 4-way LB/SB sex disaggregation, and 1-click OWWA Central Excel workbooks |
 
 ### Open Source & Side Projects
 
