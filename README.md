@@ -1,8 +1,8 @@
 <a href="https://kennethbulaga.co">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg" />
-    <img src="./header-light.svg" alt="Kenneth Bulaga — Full-Stack Developer" width="840" height="128" />
+    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg?v=2" />
+    <img src="./header-light.svg?v=2" alt="Kenneth Bulaga — Full-Stack Developer" width="840" height="128" />
   </picture>
 </a>
 
